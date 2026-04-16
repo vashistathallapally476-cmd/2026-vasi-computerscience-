@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thallapally Vashista — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-outline" id="cursorOutline"></div>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-text"><span>&lt;</span>VT<span>/&gt;</span></div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- ======= NAVBAR ======= -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="nav-logo">&lt;VT/&gt;</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#profiles">Profiles</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <i class="fas fa-sun" id="themeIcon"></i>
+    </button>
+    <a href="#contact" class="btn btn-sm">Hire Me</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about" class="mob-link">About</a></li>
+    <li><a href="#skills" class="mob-link">Skills</a></li>
+    <li><a href="#projects" class="mob-link">Projects</a></li>
+    <li><a href="#profiles" class="mob-link">Profiles</a></li>
+    <li><a href="#contact" class="mob-link">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ======= HERO ======= -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="grid-lines"></div>
+    <div class="glowing-orb orb1"></div>
+    <div class="glowing-orb orb2"></div>
+    <div class="glowing-orb orb3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge reveal-up">
+      <span class="badge-dot"></span>
+      Available for Internships
+    </div>
+    <h1 class="hero-name reveal-up">
+      <span class="line">Thallapally</span>
+      <span class="line accent-text">Vashista</span>
+    </h1>
+    <div class="hero-role reveal-up">
+      <span class="role-prefix">_</span>
+      <span class="typed-text" id="typedText"></span>
+      <span class="cursor-blink">|</span>
+    </div>
+    <p class="hero-tagline reveal-up">
+      I build <em>efficient</em> and <em>scalable</em> solutions that make an impact.
+    </p>
+    <div class="hero-cta reveal-up">
+      <a href="#projects" class="btn btn-primary">
+        <span>View Projects</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+      <a href="#contact" class="btn btn-outline">
+        <span>Contact Me</span>
+      </a>
+    </div>
+    <div class="hero-stats reveal-up">
+      <div class="stat">
+        <span class="stat-num accent-num counter" data-target="140">0</span>
+        <span class="stat-label">LeetCode Solved</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num accent-num counter" data-target="3">0</span>
+        <span class="stat-label">Full-Stack Projects</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num accent-num">9.32</span>
+        <span class="stat-label">CGPA</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-photo-wrap reveal-right">
+    <div class="photo-frame">
+      <div class="photo-ring ring1"></div>
+      <div class="photo-ring ring2"></div>
+      <img src="photos/Vashistajpg.jpeg" alt="Vashista" class="hero-photo" />
+      <div class="photo-glow"></div>
+      <div class="corner-dot tl"></div>
+      <div class="corner-dot tr"></div>
+      <div class="corner-dot bl"></div>
+      <div class="corner-dot br"></div>
+    </div>
+    <div class="floating-tag tag1"><i class="fab fa-java"></i> Java</div>
+    <div class="floating-tag tag2"><i class="fas fa-leaf"></i> Spring Boot</div>
+    <div class="floating-tag tag3"><i class="fab fa-react"></i> React.js</div>
+    <div class="floating-tag tag4"><i class="fas fa-database"></i> MongoDB</div>
+  </div>
+  <a href="#about" class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"><div class="scroll-dot"></div></div>
+  </a>
+</section>
+
+<!-- ======= ABOUT ======= -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">01 / About</span>
+      <h2 class="section-title">Who Am I?</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-lead">
+          A passionate Computer Science undergraduate from <strong>GRIET, Hyderabad</strong> with a knack for turning complex problems into elegant, performant code.
+        </p>
+        <p>
+          I specialize in building full-stack applications with <strong>Java & Spring Boot</strong> on the backend and <strong>React.js</strong> on the front. Whether it's designing RESTful APIs, optimizing database queries, or crafting pixel-perfect UIs — I love every layer of the stack.
+        </p>
+        <p>
+          Competitive programming is my gym — I've solved <strong>140+ problems on LeetCode</strong>, sharpening my skills in DSA, system design, and algorithmic thinking daily.
+        </p>
+        <div class="about-badges">
+          <span class="badge"><i class="fas fa-code"></i> DSA Enthusiast</span>
+          <span class="badge"><i class="fas fa-server"></i> Backend Dev</span>
+          <span class="badge"><i class="fas fa-palette"></i> UI Builder</span>
+          <span class="badge"><i class="fas fa-graduation-cap"></i> 9.32 CGPA</span>
+        </div>
+      </div>
+      <div class="education-timeline">
+        <h3 class="timeline-title">Education</h3>
+        <div class="timeline">
+          <div class="timeline-item active">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2022 – 2026</span>
+              <h4>B.Tech — Computer Science & Engineering</h4>
+              <p>Gokaraju Rangaraju Institute of Engineering & Technology</p>
+              <span class="timeline-grade">CGPA: 9.32</span>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2020 – 2022</span>
+              <h4>Intermediate (MPC)</h4>
+              <p>Sri Chaitanya Junior College</p>
+              <span class="timeline-grade">Score: 95.1%</span>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2019 – 2020</span>
+              <h4>SSC — Schooling</h4>
+              <p>Holy Cross High School</p>
+              <span class="timeline-grade">GPA: 10.0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= SKILLS ======= -->
+<section class="skills section" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">02 / Skills</span>
+      <h2 class="section-title">Tech Arsenal</h2>
+    </div>
+    <div class="skills-grid">
+      <!-- Languages -->
+      <div class="skill-card" data-delay="0">
+        <div class="skill-card-header">
+          <i class="fas fa-code skill-card-icon"></i>
+          <h3>Languages</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info"><span>Java</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>C</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>JavaScript</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Backend -->
+      <div class="skill-card" data-delay="100">
+        <div class="skill-card-header">
+          <i class="fas fa-server skill-card-icon"></i>
+          <h3>Backend</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info"><span>Spring Boot</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>REST APIs</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Hibernate / JPA</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Frontend -->
+      <div class="skill-card" data-delay="200">
+        <div class="skill-card-header">
+          <i class="fas fa-layer-group skill-card-icon"></i>
+          <h3>Frontend</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info"><span>React.js</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>HTML / CSS</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Databases -->
+      <div class="skill-card" data-delay="300">
+        <div class="skill-card-header">
+          <i class="fas fa-database skill-card-icon"></i>
+          <h3>Databases</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info"><span>PostgreSQL</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>MongoDB</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- DSA -->
+      <div class="skill-card" data-delay="400">
+        <div class="skill-card-header">
+          <i class="fas fa-brain skill-card-icon"></i>
+          <h3>DSA & CS</h3>
+        </div>
+        <div class="skill-pills">
+          <span class="pill">Arrays</span><span class="pill">Strings</span>
+          <span class="pill">HashMaps</span><span class="pill">Linked Lists</span>
+          <span class="pill">Trees</span><span class="pill">Graphs (DFS/BFS)</span>
+          <span class="pill">OOP</span><span class="pill">DBMS</span>
+        </div>
+      </div>
+      <!-- Tools -->
+      <div class="skill-card" data-delay="500">
+        <div class="skill-card-header">
+          <i class="fas fa-tools skill-card-icon"></i>
+          <h3>Tools & Deploy</h3>
+        </div>
+        <div class="skill-pills">
+          <span class="pill">Git</span><span class="pill">GitHub</span>
+          <span class="pill">VS Code</span><span class="pill">Postman</span>
+          <span class="pill">Netlify</span><span class="pill">Vercel</span>
+          <span class="pill">GitHub Pages</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= PROJECTS ======= -->
+<section class="projects section" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">03 / Projects</span>
+      <h2 class="section-title">What I've Built</h2>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card featured">
+        <div class="project-number">01</div>
+        <div class="project-card-inner">
+          <div class="project-tags">
+            <span class="ptag">Full-Stack</span>
+            <span class="ptag featured-tag">Featured</span>
+          </div>
+          <h3 class="project-title">Medicine Availability Finder</h3>
+          <p class="project-desc">
+            A location-based web app that helps users find nearby pharmacies with required medicines in stock. Features geolocation-based search, real-time stock updates, and a dedicated store owner dashboard for inventory management.
+          </p>
+          <div class="project-stack">
+            <span>Java</span><span>Spring Boot</span><span>React.js</span>
+            <span>MongoDB</span><span>JWT</span><span>REST APIs</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vashistathallapally476cmd" target="_blank" class="plink">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" class="plink plink-live">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+          </div>
+        </div>
+        <div class="project-glow"></div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-number">02</div>
+        <div class="project-card-inner">
+          <div class="project-tags">
+            <span class="ptag">Full-Stack</span>
+            <span class="ptag">AI / Algorithm</span>
+          </div>
+          <h3 class="project-title">SmartBudget — Product Recommender</h3>
+          <p class="project-desc">
+            An intelligent product recommendation platform that suggests best-value items within a user's budget using a custom scoring algorithm combining Trust Score, Value Score, and Final Score. Features wishlist, product comparison, and smart filtering.
+          </p>
+          <div class="project-stack">
+            <span>Java</span><span>Spring Boot</span><span>HTML/CSS/JS</span>
+            <span>REST APIs</span><span>Ranking Algorithm</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vashistathallapally476cmd" target="_blank" class="plink">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+        <div class="project-glow"></div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <div class="project-number">03</div>
+        <div class="project-card-inner">
+          <div class="project-tags">
+            <span class="ptag">Full-Stack</span>
+            <span class="ptag">FinTech</span>
+          </div>
+          <h3 class="project-title">Online Trading & Stock Rating System</h3>
+          <p class="project-desc">
+            A full-stack trading simulation platform supporting buy/sell operations, portfolio tracking, and transaction history. Built a rule-based stock rating algorithm (1–5 scale) evaluating 25+ stocks using price movement, volume trends, and market conditions.
+          </p>
+          <div class="project-stack">
+            <span>Java</span><span>React.js</span><span>Hibernate</span>
+            <span>PostgreSQL</span><span>REST APIs</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/vashistathallapally476cmd" target="_blank" class="plink">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+        <div class="project-glow"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======= CODING PROFILES ======= -->
+<section class="profiles section" id="profiles">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">04 / Profiles</span>
+      <h2 class="section-title">Coding Arena</h2>
+    </div>
+    <div class="profiles-grid">
+      <a href="https://leetcode.com/u/vashistathallapally476/" target="_blank" class="profile-card lc">
+        <div class="profile-icon-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" class="profile-logo lc-logo"/>
+        </div>
+        <div class="profile-info">
+          <h4>LeetCode</h4>
+          <div class="profile-stats">
+            <div><span class="pstat-num">140+</span><span class="pstat-label">Problems</span></div>
+            <div><span class="pstat-num">1373</span><span class="pstat-label">Rating</span></div>
+          </div>
+        </div>
+        <i class="fas fa-arrow-up-right-from-square profile-arrow"></i>
+      </a>
+
+      <a href="https://www.codechef.com/users/vashistat" target="_blank" class="profile-card cc">
+        <div class="profile-icon-wrap">
+          <div class="profile-emoji">👨‍🍳</div>
+        </div>
+        <div class="profile-info">
+          <h4>CodeChef</h4>
+          <div class="profile-stats">
+            <div><span class="pstat-num">60+</span><span class="pstat-label">Problems</span></div>
+            <div><span class="pstat-num">1202</span><span class="pstat-label">Rating</span></div>
+          </div>
+        </div>
+        <i class="fas fa-arrow-up-right-from-square profile-arrow"></i>
+      </a>
+
+      <a href="https://github.com/vashistathallapally476cmd" target="_blank" class="profile-card gh">
+        <div class="profile-icon-wrap">
+          <i class="fab fa-github profile-gi"></i>
+        </div>
+        <div class="profile-info">
+          <h4>GitHub</h4>
+          <div class="profile-stats">
+            <div><span class="pstat-num">3+</span><span class="pstat-label">Projects</span></div>
+            <div><span class="pstat-num">Active</span><span class="pstat-label">Status</span></div>
+          </div>
+        </div>
+        <i class="fas fa-arrow-up-right-from-square profile-arrow"></i>
+      </a>
+
+      <a href="mailto:vashistathallapally476@gmail.com" class="profile-card em">
+        <div class="profile-icon-wrap">
+          <i class="fas fa-envelope profile-gi"></i>
+        </div>
+        <div class="profile-info">
+          <h4>Email</h4>
+          <div class="profile-stats">
+            <div><span class="pstat-num">Open</span><span class="pstat-label">To Work</span></div>
+          </div>
+        </div>
+        <i class="fas fa-arrow-up-right-from-square profile-arrow"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======= ACHIEVEMENTS ======= -->
+<section class="achievements section" id="achievements">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">05 / Achievements</span>
+      <h2 class="section-title">Milestones</h2>
+    </div>
+    <div class="ach-grid">
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+        <h4>9.32 CGPA</h4>
+        <p>Consistently ranked among the top students in B.Tech CSE at GRIET</p>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-code"></i></div>
+        <h4>140+ LeetCode Problems</h4>
+        <p>Solved 140+ problems with a rating of 1373 covering arrays, graphs, trees and DP</p>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-fire"></i></div>
+        <h4>CodeChef 1202 Rating</h4>
+        <p>Solved 60+ competitive programming problems across multiple contest rounds</p>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-project-diagram"></i></div>
+        <h4>3 Full-Stack Projects</h4>
+        <p>Built real-world applications with Spring Boot, React.js, PostgreSQL and MongoDB</p>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-star"></i></div>
+        <h4>10 GPA — Schooling</h4>
+        <p>Perfect score in SSC from Holy Cross High School — foundation of academic excellence</p>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-chart-line"></i></div>
+        <h4>95.1% — Intermediate</h4>
+        <p>Outstanding performance in MPC at Sri Chaitanya Junior College</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CONTACT ======= -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">06 / Contact</span>
+      <h2 class="section-title">Let's Connect</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="contact-lead">
+          I'm actively looking for <strong>software development internships</strong>. If you have an opportunity or just want to say hi — my inbox is always open!
+        </p>
+        <div class="contact-items">
+          <a href="mailto:vashistathallapally476@gmail.com" class="contact-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="ci-label">Email</span>
+              <span class="ci-val">vashistathallapally476@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:7396196823" class="contact-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="ci-label">Phone</span>
+              <span class="ci-val">+91 7396196823</span>
+            </div>
+          </a>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="ci-label">Location</span>
+              <span class="ci-val">Hyderabad, India</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/vashistathallapally476cmd" target="_blank" class="social-btn" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://leetcode.com/u/vashistathallapally476/" target="_blank" class="social-btn" aria-label="LeetCode">
+            <i class="fas fa-code"></i>
+          </a>
+          <a href="mailto:vashistathallapally476@gmail.com" class="social-btn" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <a href="Resume_-_Thallapally_Vashista_1_.pdf" download class="btn btn-primary resume-btn">
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">&lt;VT/&gt;</div>
+      <p class="footer-copy">
+        Designed & Built by <strong>Thallapally Vashista</strong> © 2025
+      </p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
